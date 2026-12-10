@@ -1,8 +1,10 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
   ║  OBIWAN OBIBO — GITHUB PROFILE                               ║
-  ║  GitHub: Obi1Web3                                            ║
-  ║  Email : alt-mind-set@protonmail.com                         ║
+  ║  GitHub: obi1web3                                            ║
+  ║  Email : obiwan.john.kennedy@gmail.com                       ║
+  ║  X     : Obi1Web3                                            ║
+  ║  Base  : Enugu State, Nigeria                                ║
   ╚══════════════════════════════════════════════════════════════╝
 -->
 
@@ -14,7 +16,7 @@
 
 ```console
 obiwan@github:~$ uname -a
-GitHub/Profile Obi1Web3 x86_64 GNU/Bash
+GitHub/Profile obi1web3 x86_64 GNU/Bash
 
 obiwan@github:~$ whoami
 Obiwan Obibo
@@ -23,14 +25,14 @@ obiwan@github:~$ hostname
 obi1web3
 
 obiwan@github:~$ location
-Warri, Delta, Nigeria
+Enugu State, Nigeria
 
 obiwan@github:~$ status --current
 Building AI agents, Web3 tools, research systems,
 and campaign media infrastructure.
 
 obiwan@github:~$ echo $CONTACT
-alt-mind-set@protonmail.com
+obiwan.john.kennedy@gmail.com
 ```
 
 ---
@@ -112,17 +114,17 @@ operations:
 ## `$ contact --list`
 
 ```console
-EMAIL      alt-mind-set@protonmail.com
-GITHUB     github.com/Obi1Web3
-X          x.com/YOUR-HANDLE
-LOCATION   Warri, Delta, Nigeria
+EMAIL      obiwan.john.kennedy@gmail.com
+GITHUB     github.com/obi1web3
+X          x.com/Obi1Web3
+LOCATION   Enugu State, Nigeria
 ```
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-alt--mind--set%40protonmail.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:alt-mind-set@protonmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Obi1Web3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Obi1Web3)
-[![X](https://img.shields.io/badge/X-YOUR--HANDLE-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR-HANDLE)
+[![Email](https://img.shields.io/badge/Email-obiwan.john.kennedy%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:obiwan.john.kennedy@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-obi1web3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/obi1web3)
+[![X](https://img.shields.io/badge/X-Obi1Web3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Obi1Web3)
 
 </div>
 
@@ -132,10 +134,10 @@ LOCATION   Warri, Delta, Nigeria
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Obi1Web3&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Obi1Web3&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=obi1web3&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obi1web3&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Obi1Web3&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=obi1web3&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -156,9 +158,9 @@ LOCATION   Warri, Delta, Nigeria
 ## `$ tail -f ~/now.log`
 
 ```log
-[2026-12-10 01:25]  active  building campaign media workspace
-[2026-12-10 01:20]  active  refining terminal tooling
-[2026-12-10 01:10]  done    profile README initialized
+[2026-12-10 01:57]  active  building campaign media workspace
+[2026-12-10 01:50]  active  refining terminal tooling
+[2026-12-10 01:40]  done    profile README initialized
 [2026-12-10 00:58]  active  sprint: Solana AI Kit Skill
 [2026-12-09 23:40]  queued  sprint: Delphi Evidence Miner
 ```
